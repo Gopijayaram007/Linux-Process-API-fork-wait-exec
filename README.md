@@ -52,8 +52,8 @@ gcc fork_test.c -o fork_test
 ##OUTPUT
 
 
+<img width="798" height="186" alt="AdobeExpressPhotos_2957079d44ac495d8399124cbdeb0894_CopyEdited" src="https://github.com/user-attachments/assets/ad558044-292f-4ca8-9ad6-b88b7c4ffbe2" />
 
-<img width="663" height="277" alt="AdobeExpressPhotos_506c91f5bf4a45a8984e82b51231008e_CopyEdited" src="https://github.com/user-attachments/assets/0dd2e5c9-4391-4745-84cc-20ff16a4623a" />
 
 
 
@@ -111,12 +111,7 @@ gcc exec_test.c -o exec_test
 
 ##OUTPUT
 
-
-
-
-
-<img width="873" height="419" alt="image-1" src="https://github.com/user-attachments/assets/9c0605a5-8654-40f9-9464-283e05995154" />
-
+<img width="811" height="378" alt="image" src="https://github.com/user-attachments/assets/18532d40-913f-4e37-87f4-fb846530aabc" />
 
 
 
