@@ -51,12 +51,7 @@ gcc fork_test.c -o fork_test
 ```
 ##OUTPUT
 
-
-<img width="798" height="186" alt="AdobeExpressPhotos_2957079d44ac495d8399124cbdeb0894_CopyEdited" src="https://github.com/user-attachments/assets/ad558044-292f-4ca8-9ad6-b88b7c4ffbe2" />
-
-
-
-
+![alt text](<Screenshot from 2026-02-06 08-48-27.png>)
 
 
 ## C Program to execute Linux system commands using Linux API system calls exec() , exit() , wait() family
@@ -111,8 +106,7 @@ gcc exec_test.c -o exec_test
 
 ##OUTPUT
 
-<img width="811" height="378" alt="image" src="https://github.com/user-attachments/assets/18532d40-913f-4e37-87f4-fb846530aabc" />
-
+![alt text](<Screenshot 2026-12-13 190301.png>)
 
 
 # RESULT:
